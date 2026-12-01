@@ -1,20 +1,25 @@
 ## Sibusiso Dlamini
 
-Final-year ICT Applications Development student at Walter Sisulu University,
-East London, South Africa. I build mostly in C# — WinForms desktop apps and
-ASP.NET Core MVC with SQL Server behind them — and after hours I mess with
-AI that runs fully offline on my own machine.
+Final-year ICT (Applications Development) at **iYunivesithi Walter Sisulu**, Johannesburg, South Africa. I write C# and SQL Server mainly, Python when the thing needs to run offline, and I am working my way into Linux properly.
 
-The repo worth opening is [ImpactNexus](https://github.com/Scarff2005/ImpactNexus),
-a CSR/CSI management platform I built for varsity: four roles, company-level
-data isolation, CSV reporting, and 72 integration tests that run on every push.
-Its README lists everything the system can't do yet. I'd rather be honest
-about that than pretend it's finished.
+### What I have built
 
-The rest of what's public:
+**[ImpactNexus](https://github.com/Scarff2005/ImpactNexus)** is the one to open. A corporate social investment platform in ASP.NET Core MVC, EF Core and SQL Server. Four roles, authorisation enforced server side against the record that was actually loaded rather than the URL, and **72 integration tests** wired into GitHub Actions so they run on every push.
 
-- [ResMarket](https://github.com/Scarff2005/ResMarket) — a marketplace app for residence students, WinForms + SQL Server.
-- [great-love](https://github.com/Scarff2005/great-love) — a local AI assistant that remembers what you tell it, FastAPI + React + Ollama.
+Its README lists everything the system cannot do yet. I would rather a reviewer read that than work it out later.
 
-I'm looking for graduate or junior developer roles for 2027.
-You can reach me at sibusisodlamini419@gmail.com.
+**[ABYSSAL](https://scarff2005.github.io/abyssal/)** is a scroll driven canvas experience, live and clickable. If you have thirty seconds and no interest in .NET, open that one.
+
+**[great-love](https://github.com/Scarff2005/great-love)** is a personal assistant that runs entirely on the machine it is installed on, using FastAPI, SQLAlchemy, Ollama and React. The interesting part is deciding what to remember and how to forget it cleanly when asked.
+
+**[ResMarket](https://github.com/Scarff2005/ResMarket)** is a residence marketplace in WinForms and SQL Server, from second year.
+
+### What I am doing now
+
+Moving my daily work onto Ubuntu, making my first upstream contributions, and building a Java service so the Java on the CV stops being coursework and starts being a repository.
+
+### What I want
+
+Graduate or junior developer roles, Johannesburg or remote, starting 2027. I am available immediately for anything that starts sooner than that.
+
+**sibusisodlamini419@gmail.com**
